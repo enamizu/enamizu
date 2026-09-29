@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
- 20 catgender ⚢
+ 20 catgender
 </p>
 
 <p align="center">
