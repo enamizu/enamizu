@@ -1,7 +1,3 @@
-<p align="center"> 
-<img width="800" height="450" alt="ezgif-24809bd1d1a1f5be" src="https://github.com/user-attachments/assets/90d8fa58-afbc-4889-8f54-f3baa51f0cdc" />
-
- </p>
 
 
 <p align="center">
@@ -21,10 +17,14 @@ syshost & fictive of mizuki akiyama + amy rose
 </p>
 
 <p align="center">
+c+h always encouraged, i hide super freely no hard feelings ;-;  
+</p>
+
+<p align="center">
 ⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔
 </p>
 
-<p align="center"> <img width="800" height="450" alt="ezgif-2befd4710ef17d97" src="https://github.com/user-attachments/assets/f82674d8-73fb-417a-81e3-706ba8c5ccc6" />
+<p align="center"> <img width="800" height="454" alt="ezgif-6c5ca1b43e966bde" src="https://github.com/user-attachments/assets/c1fc5c9d-f5b3-4bbe-8efd-27798af1c287"/>
  </p>
 
  
